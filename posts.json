@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1,
+    "title": "My First Post",
+    "content": "This is the content of the first post saved to the file system."
+  },
+  {
+    "id": 2,
+    "title": "Learning Node.js",
+    "content": "CRUD operations are the bread and butter of web development."
+  },
+  {
+    "id": 3,
+    "title": "File System Module",
+    "content": "Using the 'fs' module is a great way to persist data locally."
+  }
+]
